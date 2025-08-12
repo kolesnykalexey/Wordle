@@ -1,0 +1,2 @@
+# Wordle
+Command-line game
